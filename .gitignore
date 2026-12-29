@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.sqlite*
+.venv/
+.dev/
+*.log
+Thumbs.db

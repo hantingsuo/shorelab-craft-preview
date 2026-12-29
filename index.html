@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>岸作 · 定制工坊</title>
+<link rel="stylesheet" href="ui.css">
+</head>
+<body>
+<header>
+<div class="head">
+ <div class="word"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><circle cx="24" cy="24" r="21"/><circle cx="24" cy="17" r="6"/><path d="M4 24q9-7 20 0t20 0M5 30q9-7 19 0t19 0M10 35q7-5 14 0t14 0"/></svg><div><b>岸作</b><small>SHORELAB</small></div></div>
+ <nav aria-label="工作区">
+  <a href="#design">设计台</a><a href="#library">纹样库<span id="total"></span></a><a href="#orders">生产单<span id="pending"></span></a><a href="#checks">工艺核验</a>
+ </nav>
+ <div class="env"><i></i>本地演示</div>
+</div></header>
+<main id="root"><p>正在载入本地工坊数据…</p></main>
+<footer><span>岸作 &nbsp; / &nbsp; SHORELAB</span><span>虚构工坊、设备与金额 · 无实际交易或生产</span></footer>
+<div id="notice" role="status" aria-live="polite" hidden></div>
+<dialog id="modal"><form id="sheet"><div class="line"><h2 id="sheetTitle"></h2><button id="close" type="button" class="borderless" aria-label="关闭">×</button></div>
+<div id="fields"></div>
+<p id="warning" role="alert"></p>
+<div class="line"><button id="cancel" type="button" class="quiet">取消</button><button class="primary" id="confirm" type="submit">确认</button></div>
+</form></dialog>
+<script src="studio.js"></script>
+</body></html>
